@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexaCube – Smart Desk Gadget</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Inter',sans-serif;background:#0b0b0d;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#111;position:sticky;top:0;z-index:10}
+nav .logo{font-weight:700;font-size:20px}
+nav a{color:white;text-decoration:none;margin-left:20px;font-weight:500}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding:120px 40px;background:linear-gradient(135deg,#3f5efb,#00e5ff)}
+.hero-text{max-width:520px}
+.hero h1{font-size:56px;margin:0 0 15px}
+.hero p{font-size:18px;opacity:.9}
+.hero img{width:420px;border-radius:20px;margin-left:40px}
+.btn{background:#ff7a18;border:none;color:white;padding:14px 28px;border-radius:30px;font-size:16px;font-weight:600;margin-top:20px;cursor:pointer}
+.section{padding:90px 30px;max-width:1200px;margin:auto}
+.section h2{text-align:center;margin-bottom:50px;font-size:36px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.feature{background:#151518;padding:25px;border-radius:14px;text-align:center}
+.main-product{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.main-product img{width:100%;border-radius:18px}
+.price{font-size:26px;font-weight:700;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:#151518;padding:20px;border-radius:16px;text-align:center;transition:.25s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+.video{display:flex;justify-content:center}
+.video iframe{width:100%;max-width:800px;height:450px;border:none;border-radius:16px}
+footer{background:#111;text-align:center;padding:40px;margin-top:60px;color:#aaa}
+.cart{background:#ff7a18;padding:6px 12px;border-radius:20px;margin-left:10px}
+@media(max-width:900px){
+.hero{flex-direction:column;text-align:center}
+.hero img{margin:40px 0 0;width:90%}
+.main-product{grid-template-columns:1fr}
+.hero h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">NexaCube</div>
+<div>
+<a href="#produkt">Produkt</a>
+<a href="#features">Features</a>
+<a href="#gadgets">Weitere Gadgets</a>
+<a href="#video">Video</a>
+<span class="cart">🛒 0</span>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Der Smart Cube für deinen Schreibtisch</h1>
+<p>NexaCube kombiniert futuristisches Design, LED Display, Lautsprecher und Smart Features in einem einzigen Gadget.</p>
+<button class="btn">Jetzt entdecken</button>
+</div>
+<img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f" alt="Futuristisches Gadget">
+</section>
+
+<section id="produkt" class="section">
+<h2>Das Hauptprodukt</h2>
+<div class="main-product">
+<img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d" alt="Smart Gadget auf Schreibtisch">
+<div>
+<h3>NexaCube</h3>
+<p>Ein futuristischer Smart-Cube der gleichzeitig Dekoration, Technik und Entertainment ist. Perfekt für Gamer, Creator und Technik-Fans.</p>
+<ul>
+<li>LED Pixel Display</li>
+<li>Bluetooth Lautsprecher</li>
+<li>RGB Ambient Licht</li>
+<li>App Steuerung</li>
+<li>Smart Widgets</li>
+</ul>
+<div class="price">149€</div>
+<button class="btn" onclick="addToCart()">Kaufen</button>
+</div>
+</div>
+</section>
+
+<section id="features" class="section">
+<h2>Warum NexaCube?</h2>
+<div class="features">
+<div class="feature">
+<h3>🚀 Futuristisches Design</h3>
+<p>Ein Gadget das sofort Aufmerksamkeit auf jedem Schreibtisch erzeugt.</p>
+</div>
+<div class="feature">
+<h3>🎮 Gaming Setup</h3>
+<p>Perfekt für moderne Gaming oder Streaming Setups.</p>
+</div>
+<div class="feature">
+<h3>📱 Smart Control</h3>
+<p>Steuerung per Smartphone App.</p>
+</div>
+<div class="feature">
+<h3>🔥 Social Media Gadget</h3>
+<p>Perfekt für TikTok oder Instagram Videos.</p>
+</div>
+</div>
+</section>
+
+<section id="gadgets" class="section">
+<h2>Weitere Gadgets</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7" alt="RGB Licht">
+<h3>RGB Gaming Light</h3>
+<p>Ambient Beleuchtung für dein Setup.</p>
+<div class="price">29€</div>
+<button class="btn" onclick="addToCart()">Kaufen</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3" alt="Mini Projektor">
+<h3>Mini Projektor</h3>
+<p>Mach aus jeder Wand ein Kino.</p>
+<div class="price">89€</div>
+<button class="btn" onclick="addToCart()">Kaufen</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1616627981459-d2f3c7a7d8e7" alt="Fidget Toy">
+<h3>Anti Stress Gadget</h3>
+<p>Kleines Gadget gegen Langeweile.</p>
+<div class="price">12€</div>
+<button class="btn" onclick="addToCart()">Kaufen</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598532218055-9f3c0b9b8d7a" alt="Schlüssel Finder">
+<h3>Smart Key Finder</h3>
+<p>Finde deine Schlüssel per App.</p>
+<div class="price">19€</div>
+<button class="btn" onclick="addToCart()">Kaufen</button>
+</div>
+
+</div>
+</section>
+
+<section id="video" class="section">
+<h2>Produktvideo</h2>
+<div class="video">
+<iframe src="https://www.youtube.com/embed/2Vv-BfVoq4g" allowfullscreen></iframe>
+</div>
+</section>
+
+<footer>
+<p>© 2026 NexaCube</p>
+<p>Innovative Gadgets für die Zukunft</p>
+</footer>
+
+<script>
+let cart = 0
+function addToCart(){
+cart++
+document.querySelector('.cart').innerText = '🛒 ' + cart
+}
+</script>
+
+</body>
+</html>
